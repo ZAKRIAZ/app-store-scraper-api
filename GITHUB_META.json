@@ -1,0 +1,15 @@
+{
+  "name": "app-store-scraper-api",
+  "description": "App Store scraper API: Apple App Store top charts, keyword search ranks and reviews as JSON or CSV. Python client and CLI for an Apify actor.",
+  "homepage": "https://apify.com/flash_scraper/app-store-scraper",
+  "topics": [
+    "app-store-scraper",
+    "app-store-api",
+    "app-store-reviews",
+    "top-charts",
+    "aso",
+    "itunes-api",
+    "apify",
+    "python"
+  ]
+}

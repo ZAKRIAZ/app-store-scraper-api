@@ -1,0 +1,81 @@
+# Daily App Store top chart watch: once a day, a CSV of the apps that entered a top chart since
+# the last run (here: the top 25 of the US Top Free chart in Finance).
+#
+# Setup, once (details in recipes/README.md):
+#   1. Fork this repository, or copy its app_store_scraper_api/ folder into your own repository.
+#   2. Copy this file to .github/workflows/daily-top-chart-new-apps.yml in that repository.
+#   3. Add your Apify API token as a repository secret named APIFY_TOKEN
+#      (Settings > Secrets and variables > Actions > New repository secret).
+#   4. Pick the chart below: --chart top_free | top_paid | top_grossing, --genre (finance,
+#      games, health_fitness, ... or all), --country and --max-items (Apple lists at most 100).
+#   5. In a fork, open the Actions tab and enable workflows: GitHub turns scheduled workflows
+#      off in forks until you do.
+#
+# Cost: each run starts the App Store Scraper actor on Apify with your token, and Apify bills
+# your account per app row the run returns: --max-items 25 = up to 25 rows = up to $0.075 a run
+# at the Apify Free plan price ($3.00 per 1,000 rows). The only-new filter runs here, after the
+# run, so it does not lower the bill. Drop the --only-new line to keep the whole chart every day.
+name: App Store top chart new entries (daily)
+
+on:
+  schedule:
+    - cron: "41 6 * * *"   # every day at 06:41 UTC (GitHub can start scheduled runs late)
+  workflow_dispatch:        # adds a "Run workflow" button in the Actions tab
+
+permissions:
+  contents: read
+
+concurrency:
+  group: app-store-chart-new-apps
+  cancel-in-progress: false
+
+jobs:
+  new-chart-apps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      # The list of apps already seen is kept in the Actions cache from one run to the next.
+      - name: Restore the list of apps already seen
+        uses: actions/cache/restore@v6
+        with:
+          path: .app-store-state
+          key: app-store-chart-new-apps-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: app-store-chart-new-apps-
+
+      - name: Read the chart and keep only apps not seen before
+        id: scrape
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          day="$(date -u +%F)"
+          echo "DAY=$day" >> "$GITHUB_ENV"
+          python -m app_store_scraper_api \
+            --chart top_free \
+            --genre finance \
+            --country us \
+            --max-items 25 \
+            --only-new .app-store-state/seen-chart-apps.json \
+            --max-charge-usd 0.10 \
+            --out "out/new-chart-apps-$day.csv"
+
+      - name: Save the list of apps already seen
+        uses: actions/cache/save@v6
+        with:
+          path: .app-store-state
+          key: app-store-chart-new-apps-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Upload the new chart entries as a CSV artifact
+        if: steps.scrape.outputs.rows != '0'
+        uses: actions/upload-artifact@v7
+        with:
+          name: new-chart-apps-${{ env.DAY }}
+          path: out/new-chart-apps-${{ env.DAY }}.csv
+          retention-days: 30

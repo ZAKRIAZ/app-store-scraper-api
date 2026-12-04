@@ -1,0 +1,324 @@
+[
+  {
+    "track_id": 1525179720,
+    "app_name": "Budget app - spending tracker",
+    "developer": "InnerGrow",
+    "bundle_id": "com.lightByte.Budget",
+    "category": "Finance",
+    "categories": [
+      "Finance",
+      "Productivity"
+    ],
+    "price": 0,
+    "formatted_price": "Free",
+    "currency": "USD",
+    "is_free": true,
+    "avg_rating": 4.72,
+    "rating_count": 16475,
+    "content_rating": "4+",
+    "version": "1.17.4",
+    "release_date": "2020-08-29T07:00:00Z",
+    "current_version_release_date": "2026-11-18T02:09:11Z",
+    "min_os_version": "16.0",
+    "app_url": "https://apps.apple.com/us/app/budget-app-spending-tracker/id1525179720?uo=4",
+    "developer_url": "https://apps.apple.com/us/developer/innergrow/id1828382777?uo=4",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/21/93/5c219321-a2fb-c749-cede-a7cfee496ca4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "description": "Budget App is a personal finance app for spending tracking, budget planning and money saving. It will help you reduce expenses, increase savings, and achieve greater financial freedom. Budget App, the only personal finance app you need: your BUDGET PLANNER, SPENDING TRACKER, and FINANCE TRACKER. It is free to use, no ads, no privacy peeping. 「MAIN FEATURES」 • Budget Planner – Set budget for categories & sub-categories on a weekly, monthly, or custom basis • Money Manage – Manage credit, debit, m…",
+    "developer_id": 1828382777,
+    "seller_name": "Inner Grow Limited",
+    "developer_website": "https://intuitive.studio/budget/",
+    "current_version_rating": 4.72,
+    "current_version_rating_count": 16475,
+    "file_size_bytes": 263248896,
+    "languages": [
+      "AR",
+      "EN",
+      "FR",
+      "DE",
+      "IT",
+      "JA",
+      "PT",
+      "ZH",
+      "ES",
+      "ZH"
+    ],
+    "primary_genre_id": 6015,
+    "genre_ids": [
+      "6015",
+      "6007"
+    ],
+    "advisories": [],
+    "features": [
+      "iosUniversal"
+    ],
+    "release_notes": "- add support for iOS 27 - fix bugs ----- Beta Tester needed ----- If you want to help us to test new version, contact us: [email removed] If your widget is not working, restart your iPhone. Our IG: Tiny Useful Apps",
+    "screenshot_urls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/61/b5/ea61b553-1fda-6f1b-6afb-382804052c5c/a91a6b07-8721-4cf1-97d1-3383d8c2565e_card2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/b8/69/bdb8693b-6f87-9b90-5ef0-fb4fc1f8a6da/8cd32c2d-1ef0-4616-bb50-5cd172dada21_en2_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/7b/81/d47b812c-d1ef-aa3f-9e6f-86073869a9d7/cd4393ee-3d79-4f7f-be7b-4fd057c2a11f__U9884_U7b972__U82f1_U8bed.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/a2/fe/04a2fede-62fb-3af5-f4f7-53e422bb89c4/74619b80-ae09-45b3-83fb-70c86a6c1728_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/d8/a4/2fd8a448-37ef-dee1-fe7b-28bc544ad914/b234a601-52f9-449c-9dc9-13fc79ed22d4_3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/e4/06/26e406ec-1a98-fd3d-4685-1fbcdaddb870/e0360737-49d5-4a39-87c6-378800e5f7c9_iPhone_8_Plus_en.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/9c/68/859c6812-b2a6-3b5e-9215-40310fd35983/a44858bf-173d-4c61-a8b7-b92469f1ec3b_5.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/ba/32/e0ba3223-dccc-689d-9d32-542bbe73b53e/63e561b8-de36-450f-bbaa-2254e7ced4c6_6.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/de/b3/c6deb380-3df2-f7da-6053-8311af367a53/e0ac5663-00d5-464a-8300-2828bd2985b9_7.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/81/a4/6181a4f5-ff4e-4ca1-60bd-c7aca395652e/5ee74872-5781-49ae-a294-864f24a24d5e_9.png/392x696bb.png"
+    ],
+    "ipad_screenshot_urls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/a9/30/9da930d7-a662-4f79-6caa-67910a32ce87/71fb33b5-e68b-4755-ba06-f818fe4f95ab_1.png/576x768bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/f4/56/03f45617-8657-0ce8-55be-d318e524579b/94cfdfcb-102c-4611-aa2f-f1f26445ac7e_2.png/576x768bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/6f/cc/836fcc60-8c5b-ae12-cd55-5687528d2ee5/e1b565b4-709a-46b4-86d1-dc1bdb635b75_3.png/576x768bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/a4/39/f4a4397b-a8fe-f8eb-b553-e6399cfb3863/e2136fb5-bd1a-4aeb-a310-f2abe974e9af_4.png/576x768bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/49/9c/d9499ca7-a37e-92a2-1768-52c44c13c1a9/b841e53f-0c95-4662-bb2e-5705a235b43c_5.png/576x768bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/9c/1a/119c1a56-c801-ee06-212f-e992d4df8456/e9776510-6312-4060-a857-0f2a6214e2f7_6.png/576x768bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/1e/3d/9d1e3d52-e1c6-e154-5fa9-c7fb9c383bd2/86d85405-231d-4686-9f72-6349eacd3395_7.png/576x768bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/75/fa/7b75fa61-9a41-7dc8-e5c5-a13ce8200033/6ca1337c-09e7-45d1-9ae4-b0fe2e5cdf82_8.png/576x768bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/7d/13/4c7d13e4-6120-9cc9-8b9f-4e87234716d4/fb8bcfe6-7063-4254-965c-668bd10e35d9_9.png/576x768bb.png"
+    ],
+    "chart_rank": null,
+    "chart_name": null,
+    "chart_genre": null,
+    "search_term": "budget",
+    "search_rank": 1,
+    "search_matches": [
+      {
+        "term": "budget",
+        "rank": 1
+      }
+    ],
+    "source": "search",
+    "country": "us",
+    "scraped_at": "2026-12-04T18:05:08Z"
+  },
+  {
+    "track_id": 942571931,
+    "app_name": "EveryDollar: Budget Management",
+    "developer": "The Lampo Group Incorporated",
+    "bundle_id": "com.everydollar.EveryDollar",
+    "category": "Finance",
+    "categories": [
+      "Finance",
+      "Productivity"
+    ],
+    "price": 0,
+    "formatted_price": "Free",
+    "currency": "USD",
+    "is_free": true,
+    "avg_rating": 4.73,
+    "rating_count": 84287,
+    "content_rating": "4+",
+    "version": "2026.12.20",
+    "release_date": "2015-02-28T01:46:45Z",
+    "current_version_release_date": "2026-12-02T21:57:19Z",
+    "min_os_version": "16.0",
+    "app_url": "https://apps.apple.com/us/app/everydollar-budget-management/id942571931?uo=4",
+    "developer_url": "https://apps.apple.com/us/developer/the-lampo-group-incorporated/id380709890?uo=4",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/17/7e/15177e63-2b4f-30d8-fb47-fb0dce5d0df7/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "description": "EveryDollar is the personal budget app for any money goal: save money, pay off debt & more. Create quick budgets easily with your personal budget planner. Tracking expenses & transactions is simple: plan budget management & see how your progress impacts your finances. It doesn’t stop there: plan spending & savings, upcoming expenses, set savings goals & manage personal finances. An easy budget gives you permission to spend when you give every dollar a job. Gain financial peace, take control of y…",
+    "developer_id": 380709890,
+    "seller_name": "The Lampo Group Incorporated",
+    "developer_website": "https://www.ramseysolutions.com/ramseyplus/everydollar",
+    "current_version_rating": 4.73,
+    "current_version_rating_count": 84287,
+    "file_size_bytes": 129309696,
+    "languages": [
+      "EN"
+    ],
+    "primary_genre_id": 6015,
+    "genre_ids": [
+      "6015",
+      "6007"
+    ],
+    "advisories": [],
+    "features": [
+      "iosUniversal"
+    ],
+    "release_notes": "Big update. Same mission: help you win with money. Fresh new design — cleaner, clearer, and nicer to live in every day. Dark mode — find it in Settings anytime. Performance overhaul — faster, smoother, more reliable. Reorder your budget — a new dedicated screen makes it easier than ever. In-app support chat — help is one tap away. Keep going — you've got this.",
+    "screenshot_urls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/ff/52/f7ff5229-9162-3dde-043c-40e5a87b921c/Ramsey_Solutions_EveryDollar_US_iOS_6.9_Screenshots_261023_V1_01.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/ec/6e/19ec6ef8-b31d-33cc-e6bf-b10a382c355b/Ramsey_Solutions_EveryDollar_US_iOS_6.9_Screenshots_261023_V1_02.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/46/2a/c1462a54-b634-f9c1-4560-716c5ab50aa4/Ramsey_Solutions_EveryDollar_US_iOS_6.9_Screenshots_261023_V1_03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/19/68/07196803-badb-091e-fed3-f1ab1ce5b765/Ramsey_Solutions_EveryDollar_US_iOS_6.9_Screenshots_261023_V1_04.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/97/74/69977424-1355-fb1e-baa1-b258d73de067/Ramsey-Solutions_EveryDollar_US_iOS_6.9_Screenshots_261023_V1_05.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/d5/23/bad5233c-8507-78b6-172a-6d7e7f71f793/Ramsey_Solutions_EveryDollar_US_iOS_6.9_Screenshots_261023_V1_06.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/36/1f/c7361f73-9336-2912-2fee-9f4983c0f676/Ramsey-Solutions_EveryDollar_US_iOS_6.9_Screenshots_261023_V1_07.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/35/43/123543e6-f868-9a29-7009-bec8194dbc08/Ramsey-Solutions_EveryDollar_US_iOS_6.9_Screenshots_261023_V1_08.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/46/94/60469466-c83b-a120-2a66-e867236132bc/Ramsey_Solutions_EveryDollar_US_iOS_6.9_Screenshots_261023_V1_9.png/320x480bb.jpg"
+    ],
+    "ipad_screenshot_urls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/19/0d/20190dde-7a07-3898-ad75-87a84905ec10/Ramsey_Solutions_EveryDollar_US_iOS_13_Screenshots_261023_V1_01.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/64/b8/ad64b8ae-820b-e27b-421f-f4e85af74e35/Ramsey_Solutions_EveryDollar_US_iOS_13_Screenshots_261023_V1_02.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/bf/74/b8bf743c-b9eb-1135-019b-724c44def0a3/Ramsey_Solutions_EveryDollar_US_iOS_13_Screenshots_261023_V1_03.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/38/96/5a389680-8f34-d96a-2f15-8fd2c9cd8e67/Ramsey_Solutions_EveryDollar_US_iOS_13_Screenshots_261023_V1_04.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/85/92/d9859280-9df3-7809-1e31-a9a0b4ad839e/Ramsey_Solutions_EveryDollar_US_iOS_13_Screenshots_261023_V1_05.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/e3/b0/29e3b0ab-2ee2-3b45-c36a-cc308695d731/Ramsey_Solutions_EveryDollar_US_iOS_13_Screenshots_261023_V1_06.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/0d/1e/bb0d1ee7-8445-f9fe-f957-cb47f2559295/Ramsey_Solutions_EveryDollar_US_iOS_13_Screenshots_261023_V1_07.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/44/da/2d44dac9-34be-f3c0-293b-624fc0788edd/Ramsey_Solutions_EveryDollar_US_iOS_13_Screenshots_261023_V1_08.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/53/00/85530069-f7fd-cc55-9baf-adcc46e9a979/Ramsey_Solutions_EveryDollar_US_iOS_13_Screenshots_261023_V1_9.png/360x480bb.jpg"
+    ],
+    "chart_rank": null,
+    "chart_name": null,
+    "chart_genre": null,
+    "search_term": "budget",
+    "search_rank": 2,
+    "search_matches": [
+      {
+        "term": "budget",
+        "rank": 2
+      }
+    ],
+    "source": "search",
+    "country": "us",
+    "scraped_at": "2026-12-04T18:05:08Z"
+  },
+  {
+    "track_id": 1459319842,
+    "app_name": "Monarch: Budget & Track Money",
+    "developer": "Monarch Money, Inc.",
+    "bundle_id": "com.monarchmoney.mobile",
+    "category": "Finance",
+    "categories": [
+      "Finance",
+      "Productivity"
+    ],
+    "price": 0,
+    "formatted_price": "Free",
+    "currency": "USD",
+    "is_free": true,
+    "avg_rating": 4.89,
+    "rating_count": 121208,
+    "content_rating": "4+",
+    "version": "2.0.137",
+    "release_date": "2020-11-18T08:00:00Z",
+    "current_version_release_date": "2026-12-03T16:56:33Z",
+    "min_os_version": "15.1",
+    "app_url": "https://apps.apple.com/us/app/monarch-budget-track-money/id1459319842?uo=4",
+    "developer_url": "https://apps.apple.com/us/developer/monarch-money-inc/id1459319841?uo=4",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/8e/9d/848e9dc9-9272-35ed-d969-ef3b3890e3df/AppIcon-Default-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "description": "Consider Monarch your home base for money clarity. Simplify your finances by bringing all your accounts into one easy view, have confidence in always knowing where your money is and where it's going, and collaborate with your partner or financial professional to track, budget, and reach goals together. Monarch has been recognized by the Wall Street Journal as the “Best Budgeting App,” by Forbes as the “Best Mint Replacement” and by Motley Fool as the “Best Budgeting App for Couples and Families.…",
+    "developer_id": 1459319841,
+    "seller_name": "Monarch Money, Inc.",
+    "developer_website": "https://www.monarchmoney.com",
+    "current_version_rating": 4.89,
+    "current_version_rating_count": 121208,
+    "file_size_bytes": 100981760,
+    "languages": [
+      "EN"
+    ],
+    "primary_genre_id": 6015,
+    "genre_ids": [
+      "6015",
+      "6007"
+    ],
+    "advisories": [],
+    "features": [
+      "iosUniversal"
+    ],
+    "release_notes": "- Split rules now accept negative amounts and percentages outside 0-100% when totals balance. - You can now tap a tag's or merchant's transaction count in Settings to see its transactions. - Transaction details now group their fields into cards. - Other bug fixes and improvements. We're always improving Monarch to better support you! Keep an eye out for more updates and fixes along the way.",
+    "screenshot_urls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/bd/a2/c5bda240-40ca-410c-3b96-697c106c0820/AppStore_Mobile_Frame1_1179x2556.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/7b/74/b67b7498-143b-571e-85db-ac2f30b5999b/AppStore_Mobile_Frame2_1179x2556.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/df/d3/b4dfd34e-8781-54fa-97b1-768d3a96915d/AppStore_Mobile_Frame3_1179x2556.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/b3/8d/62b38d38-dea8-0055-b141-8e8ee367d705/AppStore_Mobile_Frame4_1179x2556.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/36/ee/7b36ee62-3551-c669-e8f8-6ae145134fb6/AppStore_Mobile_Frame5_1179x2556.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/13/e1/dd13e16b-cfd9-13f1-3e21-0cb8867f5a1e/AppStore_Mobile_Frame6_1179x2556.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/f6/14/10f614db-a045-870a-a372-e7b7a495c2b0/AppStore_Mobile_Frame7_1179x2556.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/31/1e/9d311ede-bb64-2045-295b-e86819c28c47/AppStore_Mobile_Frame8_1179x2556.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/dc/21/dddc213b-8dc5-733c-746a-1c454cbbeb43/AppStore_Mobile_Frame9_1179x2556.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/d7/3f/ead73f4c-5c3c-86cc-ff7e-f7d8a41cab49/AppStore_Mobile_Frame10_1179x2556.jpg/320x480bb.jpg"
+    ],
+    "ipad_screenshot_urls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/13/46/2b134696-cb17-1b90-21af-e5668fbf2887/AppStore_iPad_Frame1.jpg/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/02/30/21023083-bfda-b9b5-fa45-0fd70a4f7a4e/AppStore_iPad_Frame2.jpg/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/cf/60/32cf6065-e74d-9438-38bf-34edda62658b/AppStore_iPad_Frame3.jpg/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/1d/04/631d0428-78cd-2fdb-7f1c-179a898a27fa/AppStore_iPad_Frame4.jpg/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/92/1f/a8921f9b-e226-3e3a-ebea-9bd3dc534def/AppStore_iPad_Frame5.jpg/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/d8/d5/71d8d5b6-b897-a7e1-4f75-806ab5c1f8bc/AppStore_iPad_Frame6.jpg/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/07/d4/9a07d44c-de15-5d30-0a12-26252058e66b/AppStore_iPad_Frame7.jpg/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/3f/3e/c03f3ef0-a1cd-ca30-4e54-03f01b980d3a/AppStore_iPad_Frame8.jpg/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/85/34/97853412-1cf1-d3d3-239e-5484125cb951/AppStore_iPad_Frame9.jpg/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/a6/40/f7a6405c-7c2c-5fa2-9d32-a17ef903ab29/AppStore_iPad_Frame10.jpg/360x480bb.jpg"
+    ],
+    "chart_rank": null,
+    "chart_name": null,
+    "chart_genre": null,
+    "search_term": "budget",
+    "search_rank": 4,
+    "search_matches": [
+      {
+        "term": "budget",
+        "rank": 4
+      }
+    ],
+    "source": "search",
+    "country": "us",
+    "scraped_at": "2026-12-04T18:05:08Z"
+  },
+  {
+    "track_id": 1130616675,
+    "app_name": "Rocket Money - Bills & Budgets",
+    "developer": "Rocket Money",
+    "bundle_id": "com.truebill.truebillnative",
+    "category": "Finance",
+    "categories": [
+      "Finance",
+      "Productivity"
+    ],
+    "price": 0,
+    "formatted_price": "Free",
+    "currency": "USD",
+    "is_free": true,
+    "avg_rating": 4.47,
+    "rating_count": 412691,
+    "content_rating": "4+",
+    "version": "17.4.0",
+    "release_date": "2016-07-05T22:01:56Z",
+    "current_version_release_date": "2026-11-24T16:58:47Z",
+    "min_os_version": "16.4",
+    "app_url": "https://apps.apple.com/us/app/rocket-money-bills-budgets/id1130616675?uo=4",
+    "developer_url": "https://apps.apple.com/us/developer/rocket-money/id1130616674?uo=4",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/e3/28/c4e3280c-b6ca-d11a-965d-937f942ad795/rocketMoney-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "description": "Join over 10 million members in using Rocket Money, the all-in-one personal finance app. Save more, spend less, see everything, and take back control of your financial life. \"One of the best personal finance apps we've tested.\" - PC Mag KEY FEATURES - Find and cancel forgotten subscriptions - Rowan by Rocket Money your AI-powered financial assistant - Create a monthly budget and track spending by category - Lower your bills and let Rocket Money negotiate on your behalf - Track your monthly expen…",
+    "developer_id": 1130616674,
+    "seller_name": "Rocket Money",
+    "developer_website": "https://www.rocketmoney.com/",
+    "current_version_rating": 4.47,
+    "current_version_rating_count": 412691,
+    "file_size_bytes": 222460928,
+    "languages": [
+      "EN"
+    ],
+    "primary_genre_id": 6015,
+    "genre_ids": [
+      "6015",
+      "6007"
+    ],
+    "advisories": [],
+    "features": [],
+    "release_notes": "Bug fixes and improvements.",
+    "screenshot_urls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/15/a3/2915a360-398e-5b3a-36a5-97d2babe8173/ASO_iOS_1320x2868_C1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/d7/f0/95d7f0af-d23c-ee44-fb4d-1918f8962e10/ASO_iOS_1320x2868_C2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/2d/40/2c2d4063-0dac-630c-98fe-2873b0e1c5f0/ASO_iOS_1320x2868_C3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/9c/89/119c890d-7396-8028-8dd7-2d97b3ec2bba/ASO_iOS_1320x2868_C4.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/61/33/d06133b5-7bd0-237b-8594-dd4f533d1aab/ASO_iOS_1320x2868_C5.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/91/96/5c9196b9-f5f8-60be-7390-8ce42dd92e00/ASO_iOS_1320x2868_C6.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/99/60/70996065-95d5-c995-470e-9fb09b32337f/ASO_iOS_1320x2868_C7.png/320x480bb.jpg"
+    ],
+    "ipad_screenshot_urls": [],
+    "chart_rank": null,
+    "chart_name": null,
+    "chart_genre": null,
+    "search_term": "budget",
+    "search_rank": 5,
+    "search_matches": [
+      {
+        "term": "budget",
+        "rank": 5
+      }
+    ],
+    "source": "search",
+    "country": "us",
+    "scraped_at": "2026-12-04T18:05:08Z"
+  }
+]

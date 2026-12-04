@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "app-store-scraper-api"
+version = "0.1.0"
+description = "App Store scraper API client: Apple App Store top charts, keyword search results and reviews as JSON or CSV, through an Apify actor."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["app store scraper", "app store api", "top charts", "app store reviews", "aso", "apify"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Internet :: WWW/HTTP",
+]
+
+[project.urls]
+"Actor on Apify" = "https://apify.com/flash_scraper/app-store-scraper"
+
+[project.scripts]
+app-store-scraper = "app_store_scraper_api.cli:main"
+
+[tool.setuptools]
+packages = ["app_store_scraper_api"]

@@ -1,0 +1,80 @@
+# Daily App Store review watch: once a day, a CSV of the reviews that are new since the last run.
+#
+# Setup, once (details in recipes/README.md):
+#   1. Fork this repository, or copy its app_store_scraper_api/ folder into your own repository.
+#   2. Copy this file to .github/workflows/daily-new-reviews.yml in that repository.
+#   3. Add your Apify API token as a repository secret named APIFY_TOKEN
+#      (Settings > Secrets and variables > Actions > New repository secret).
+#   4. Put your apps on the --app lines below: App Store ids, App Store URLs or bundle ids.
+#   5. In a fork, open the Actions tab and enable workflows: GitHub turns scheduled workflows
+#      off in forks until you do.
+#
+# Cost: each run starts the App Store Scraper actor on Apify with your token, and Apify bills
+# your account per app row; the reviews ride inside the app rows. Two apps = 2 rows = $0.006 a
+# run at the Apify Free plan price ($3.00 per 1,000 rows). The only-new filter runs here, after
+# the run, so it does not lower the bill.
+name: App Store new reviews (daily)
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # every day at 06:17 UTC (GitHub can start scheduled runs late)
+  workflow_dispatch:        # adds a "Run workflow" button in the Actions tab
+
+permissions:
+  contents: read
+
+concurrency:
+  group: app-store-new-reviews
+  cancel-in-progress: false
+
+jobs:
+  new-reviews:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      # The list of reviews already seen is kept in the Actions cache from one run to the next.
+      - name: Restore the list of reviews already seen
+        uses: actions/cache/restore@v6
+        with:
+          path: .app-store-state
+          key: app-store-new-reviews-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: app-store-new-reviews-
+
+      - name: Fetch the latest reviews and keep only the new ones
+        id: scrape
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          day="$(date -u +%F)"
+          echo "DAY=$day" >> "$GITHUB_ENV"
+          python -m app_store_scraper_api \
+            --app 389801252 \
+            --app com.spotify.client \
+            --country us \
+            --rows reviews \
+            --reviews-per-app 50 \
+            --only-new .app-store-state/seen-reviews.json \
+            --max-charge-usd 0.10 \
+            --out "out/new-reviews-$day.csv"
+
+      - name: Save the list of reviews already seen
+        uses: actions/cache/save@v6
+        with:
+          path: .app-store-state
+          key: app-store-new-reviews-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Upload the new reviews as a CSV artifact
+        if: steps.scrape.outputs.rows != '0'
+        uses: actions/upload-artifact@v7
+        with:
+          name: new-reviews-${{ env.DAY }}
+          path: out/new-reviews-${{ env.DAY }}.csv
+          retention-days: 30

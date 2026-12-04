@@ -1,0 +1,11 @@
+{
+  "appIds": [
+    "389801252",
+    "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580",
+    "com.picsart.studio"
+  ],
+  "country": "us",
+  "maxItems": 3,
+  "includeReviews": true,
+  "reviewsPerApp": 50
+}
