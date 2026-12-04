@@ -87,7 +87,7 @@ Each call starts one actor run. `max_total_charge_usd=` asks Apify to cap what t
 
 ## App Store top charts API
 
-Set `chart` to `top_free`, `top_paid` or `top_grossing` and `genre` to one of 26 categories (`all`, `finance`, `games`, `health_fitness`, `productivity`, `business`, `education`, `shopping`, `social_networking`, `photo_video`, ...). Each row carries `chart_rank` (1 = top), `chart_name` and `chart_genre`, plus the app's price, rating, rating count and publisher, which the chart feed itself does not include. Apple lists at most 100 apps per chart, and charts are per storefront (`country`). Top Grossing ranks apps by revenue; Apple does not publish the amounts.
+Set `chart` to `top_free`, `top_paid` or `top_grossing` and `genre` to one of 26 categories (`all`, `finance`, `games`, `health_fitness`, `productivity`, `business`, `education`, `shopping`, `social_networking`, `photo_video`, ...). Each row carries `chart_rank` (1 = top), `chart_name` and `chart_genre`, plus the app's rating and rating count (the chart feed itself has neither), price and publisher. Apple lists at most 100 apps per chart, and charts are per storefront (`country`). Top Grossing ranks apps by revenue; Apple does not publish the amounts.
 
 ```json
 { "chart": "top_grossing", "genre": "finance", "country": "us", "maxItems": 50 }
